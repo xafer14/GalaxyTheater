@@ -1,0 +1,6 @@
+mainLowerEarlyShowTicketsLeft:0
+mainUpperEarlyShowTicketsLeft:280
+mezzanineEarlyShowTicketsLeft:200
+mainLowerLateShowTicketsLeft:110
+mainUpperLateShowTicketsLeft:258
+mezzanineLateShowTicketsLeft:243
